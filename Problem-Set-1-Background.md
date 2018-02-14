@@ -17,3 +17,6 @@ We placed five files into the code repository. Four of the files are data files,
 
 As a first order of business, please down-load these files and unzip them. See if you can load them into your analysis platform of choice. It would also be great if you could look at the paper before class on Thursday. 
 
+Also, the data is posted on this site from 10x genomics (along with other related and unrelated data). You can see the different formats people use to start and exchange the data by browsing. 
+
+https://support.10xgenomics.com/single-cell-gene-expression/datasets
