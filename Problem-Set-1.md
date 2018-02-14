@@ -9,3 +9,8 @@ So if we have a cell with gene counts (g_1,...,g_n), we first calculate g_j/(sum
 Then, we selected ~ 6000 genes in the middle of the gene expression range for analysis. 
 
 https://www.nature.com/articles/ncomms14049
+
+We placed five files into the code repository. Four of the files are data files, and the fifth file contains gene names. All files are compressed and in csv format. 
+
+As a first order of business, please down-load these files and unzip them. 
+
