@@ -1,3 +1,5 @@
+General Issue: Problems 2 and 4 are required. Choose either 1 or 3. They are ordered by topic, so the order is a bit odd. 
+
 1) 
 
 Website in problem one appears to not be working. This link should work: 
