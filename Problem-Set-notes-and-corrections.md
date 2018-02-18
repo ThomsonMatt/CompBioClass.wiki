@@ -6,7 +6,7 @@ Website in problem one appears to not be working. This link should work:
 
 http://www.cell.com/molecular-cell/pdfExtended/S1097-2765(14)00563-2
 
-1.5) Expect  = mean counts post drop-seq. 
+1.5) Expect  means mean count number in a drop-seq measurement where sampling is 10%. 
 
 
 2) 
@@ -19,4 +19,10 @@ For this problem, you can use the formula we derived to estimate the rate of a P
 4) We deposited the data on github without text to avoid problems with data loading. 
 
 In the data, columns are cells and rows are genes. 
+
+Confidence interval estimates are returned by the gamma MLE packages, and you can use those estimates directly. 
+
+
+If you are interested and looking for extensions, you can calculate the L1 or L2 distance between your estimates of P(g|health) and P(g|aml) on a gene by gene basis. 
+
 
