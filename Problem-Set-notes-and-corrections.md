@@ -1,4 +1,4 @@
-General Issue: Problems 2 and 4 are required. Choose either 1 or 3. They are ordered by topic, so the order is a bit odd. 
+General Issue: Problems 2 and 4 are both required. For optional problems, choose either 1 or 3. They are ordered by topic, so the optional problems are inter-leaved with the required. 
 
 1) 
 
@@ -19,5 +19,4 @@ For this problem, you can use the formula we derived to estimate the rate of a P
 4) We deposited the data on github without text to avoid problems with data loading. 
 
 In the data, columns are cells and rows are genes. 
-
 
