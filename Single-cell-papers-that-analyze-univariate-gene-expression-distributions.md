@@ -8,4 +8,3 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256722/
 
 
 
-/Users/matt/Dropbox (Thomson Lab)/CompBioClassGit/healthy_dist_1.png
