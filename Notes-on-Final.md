@@ -32,6 +32,5 @@ Make sure to look at the paper that the data came from. They have a bunch of tSN
 
 This is what my 2D PCA projection looks like. 
 
-
-
+CompBioClass/FinalExam/Screen Shot 2018-03-11 at 10.54.38 PM.png
 
