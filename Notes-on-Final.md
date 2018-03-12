@@ -1,5 +1,7 @@
 General notes: one tip--when getting methods and code working--exploit sub-sampling. For both the bio and computational tracks, you can start small and get things working before scaling up the method. 
 
+Note: the Aml1 data has some zero rows that you will need to remove before doing normalization, PCA, and tSNE. 
+
 
 Computational Track: 
 
@@ -33,4 +35,3 @@ Make sure to look at the paper that the data came from. They have a bunch of tSN
 This is what my 2D PCA projection looks like. 
 
 CompBioClass/FinalExam/Screen Shot 2018-03-11 at 10.54.38 PM.png
-
