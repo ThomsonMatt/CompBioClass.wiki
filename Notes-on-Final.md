@@ -1,3 +1,6 @@
+General notes: one tip--when getting methods and code working--exploit sub-sampling. For both the bio and computational tracks, you can start small and get things working before scaling up the method. 
+
+
 Computational Track: 
 
 (1) Perplexity. 
@@ -25,7 +28,6 @@ http://www.jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf
 Bio track: 
 
 Make sure to look at the paper that the data came from. They have a bunch of tSNE plots in that paper which will give you some guidance about geometry and biology. 
-
 
 
 
